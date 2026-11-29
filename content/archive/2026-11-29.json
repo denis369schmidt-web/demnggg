@@ -1,81 +1,69 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-10-28",
-  "generatedAt": "2026-10-28T11:21:02.574Z",
-  "attempt": 2,
+  "edition": "2026-11-29",
+  "generatedAt": "2026-11-29T14:15:24.230Z",
+  "attempt": 0,
   "theme": {
-    "id": "goldene-stunde",
-    "title": "Goldene Stunde",
-    "mood": "dankbar",
-    "description": "Der Moment, in dem alles kurz still steht und glänzt.",
+    "id": "eiszeit",
+    "title": "Eiszeit",
+    "mood": "kalt",
+    "description": "Kühler Kopf, messerscharfe Punchlines.",
     "keywords": [
-      "Sonne",
-      "Gold",
-      "Moment",
-      "Frieden",
-      "Licht",
-      "Dank"
+      "Eis",
+      "Frost",
+      "Kälte",
+      "Klinge",
+      "Kristall",
+      "Atemwolke"
     ]
   },
   "challenge": {
-    "id": "cypher-staffel",
-    "title": "Cypher-Staffel",
-    "task": "Nimm 12 Bars zu „Goldene Stunde“ auf, höre sie an und antworte dir selbst mit 12 Kontra-Bars.",
+    "id": "freestyle-zirkel",
+    "title": "Freestyle-Zirkel",
+    "task": "Freestyle 16 Bars über „Eiszeit“ – nutze alle Wörter aus dem Wortpaket „Gefühl & Bewegung“ mindestens einmal.",
     "constraint": "Die letzte Bar zitiert die erste Bar mit neuem Kontext.",
-    "bars": 12,
-    "bpm": 144
+    "bars": 16,
+    "bpm": 88
   },
   "wordPacks": [
     {
-      "id": "goldene-stunde-thema",
-      "title": "Thema: Goldene Stunde",
+      "id": "eiszeit-thema",
+      "title": "Thema: Eiszeit",
       "words": [
-        "Sonne",
-        "Moment",
-        "Dank",
-        "Frieden",
-        "Gold",
-        "Licht"
+        "Kälte",
+        "Kristall",
+        "Frost",
+        "Atemwolke",
+        "Eis",
+        "Klinge"
       ]
     },
     {
-      "id": "2026-10-28-bilder",
+      "id": "2026-11-29-bilder",
       "title": "Bilder & Metaphern",
       "words": [
-        "Fundament",
-        "Kompass",
+        "Skyline",
+        "Anker",
+        "Schatten",
         "Radar",
-        "Leuchtturm",
-        "Tinte",
-        "Spiegel"
+        "Satellit",
+        "Fundament"
       ]
     },
     {
-      "id": "2026-10-28-energie",
+      "id": "2026-11-29-energie",
       "title": "Gefühl & Bewegung",
       "words": [
-        "Feuer",
-        "Geduld",
-        "Glut",
+        "Mut",
+        "Fokus",
+        "Haltung",
         "kreisen",
-        "starten",
+        "landen",
         "schweben"
       ]
     }
   ],
   "rhymePairs": [
-    {
-      "a": "Klang",
-      "b": "Drang"
-    },
-    {
-      "a": "Traum",
-      "b": "Raum"
-    },
-    {
-      "a": "Wind",
-      "b": "geschwind"
-    },
     {
       "a": "Boden",
       "b": "Methoden"
@@ -85,37 +73,49 @@
       "b": "Mut"
     },
     {
-      "a": "Fluss",
-      "b": "Schluss"
+      "a": "Kette",
+      "b": "Wette"
+    },
+    {
+      "a": "Ton",
+      "b": "davon"
+    },
+    {
+      "a": "Hand",
+      "b": "Verstand"
+    },
+    {
+      "a": "Beben",
+      "b": "schweben"
     }
   ],
   "starterBars": [
     {
-      "line": "Magnet in den Zeilen, jede Silbe nimmt mich mit",
+      "line": "Ich stapel Silben auf Frost, bis der Pegel sich häuft",
       "syllables": 13
     },
     {
-      "line": "Zwischen Gold und Magnet find ich Raum für den Reim",
-      "syllables": 12
-    },
-    {
-      "line": "Mit Magnet in der Stimme klingt selbst Stille wie ein Ruf",
+      "line": "Mit Echo in der Stimme klingt selbst Stille wie ein Ruf",
       "syllables": 14
     },
     {
-      "line": "Gold bleibt der Anker, wenn der Offbeat mich ruft",
+      "line": "Eis bleibt der Anker, wenn der Offbeat mich ruft",
+      "syllables": 11
+    },
+    {
+      "line": "Aus Frost wird ein Plan, aus dem Plan wird ein Schritt",
       "syllables": 11
     }
   ],
   "flowTip": {
-    "id": "tempo-treppe",
-    "title": "Tempo-Treppe",
-    "tip": "Trainiere denselben Text bei 85, 95 und 110 BPM. Wer die Treppe hochkommt, sitzt bei jedem Beat."
+    "id": "aufnahme-check",
+    "title": "Der 24-Stunden-Check",
+    "tip": "Höre jede Aufnahme erst am nächsten Tag erneut. Frische Ohren erkennen Timing-Fehler sofort."
   },
-  "quote": "Erst kommt die Übung, dann der Flow, dann der Moment, in dem beides verschwindet.",
+  "quote": "Jede krumme Bar von heute ist das Fundament der geraden von morgen.",
   "beatPreset": {
-    "bpm": 144,
-    "pattern": "Trap Halftime",
+    "bpm": 88,
+    "pattern": "Boom Bap",
     "energy": "mittel"
   },
   "editorial": {
@@ -156,7 +156,7 @@
   "health": {
     "status": "gruen",
     "editionCount": 31,
-    "latestEdition": "2026-10-28",
+    "latestEdition": "2026-11-29",
     "archivedEditions": 30,
     "prunedEditions": 1,
     "notes": [

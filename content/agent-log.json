@@ -1,5 +1,40 @@
 [
   {
+    "runAt": "2026-11-30T16:58:50.044Z",
+    "edition": "2026-11-30",
+    "attempt": 0,
+    "status": "veröffentlicht",
+    "score": 100,
+    "durationMs": 27,
+    "stages": [
+      {
+        "name": "Research",
+        "ok": true,
+        "summary": "Thema „Gewitterfront“, Double-Time Drill @ 152 BPM."
+      },
+      {
+        "name": "Draft",
+        "ok": true,
+        "summary": "Challenge „Flip the Beat“ (12 Bars), Versuch 1."
+      },
+      {
+        "name": "Editor",
+        "ok": true,
+        "summary": "6/6 Gates grün, Score 100."
+      },
+      {
+        "name": "Maintenance",
+        "ok": true,
+        "summary": "Archiv: 30 Editionen, 1 bereinigt, Status gruen."
+      },
+      {
+        "name": "Publisher",
+        "ok": true,
+        "summary": "Edition 2026-11-30 veröffentlicht (Hash 90891567)."
+      }
+    ]
+  },
+  {
     "runAt": "2026-11-29T14:15:24.230Z",
     "edition": "2026-11-29",
     "attempt": 0,
@@ -1876,41 +1911,6 @@
         "name": "Publisher",
         "ok": true,
         "summary": "Edition 2026-10-11 veröffentlicht (Hash 3373a834)."
-      }
-    ]
-  },
-  {
-    "runAt": "2026-10-10T11:11:31.123Z",
-    "edition": "2026-10-10",
-    "attempt": 0,
-    "status": "veröffentlicht",
-    "score": 99,
-    "durationMs": 16,
-    "stages": [
-      {
-        "name": "Research",
-        "ok": true,
-        "summary": "Thema „Straßenträume“, West Coast Bounce @ 100 BPM."
-      },
-      {
-        "name": "Draft",
-        "ok": true,
-        "summary": "Challenge „Storytelling-Run“ (8 Bars), Versuch 1."
-      },
-      {
-        "name": "Editor",
-        "ok": true,
-        "summary": "6/6 Gates grün, Score 99."
-      },
-      {
-        "name": "Maintenance",
-        "ok": true,
-        "summary": "Archiv: 30 Editionen, 1 bereinigt, Status gruen."
-      },
-      {
-        "name": "Publisher",
-        "ok": true,
-        "summary": "Edition 2026-10-10 veröffentlicht (Hash 911114e)."
       }
     ]
   }

@@ -1,122 +1,122 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-11-29",
-  "generatedAt": "2026-11-29T14:15:24.230Z",
+  "edition": "2026-11-30",
+  "generatedAt": "2026-11-30T16:58:50.044Z",
   "attempt": 0,
   "theme": {
-    "id": "eiszeit",
-    "title": "Eiszeit",
-    "mood": "kalt",
-    "description": "Kühler Kopf, messerscharfe Punchlines.",
+    "id": "gewitterfront",
+    "title": "Gewitterfront",
+    "mood": "energisch",
+    "description": "Druck ablassen – jede Silbe ein Donnerschlag.",
     "keywords": [
-      "Eis",
-      "Frost",
-      "Kälte",
-      "Klinge",
-      "Kristall",
-      "Atemwolke"
+      "Gewitter",
+      "Blitz",
+      "Druck",
+      "Sturm",
+      "Energie",
+      "Beben"
     ]
   },
   "challenge": {
-    "id": "freestyle-zirkel",
-    "title": "Freestyle-Zirkel",
-    "task": "Freestyle 16 Bars über „Eiszeit“ – nutze alle Wörter aus dem Wortpaket „Gefühl & Bewegung“ mindestens einmal.",
-    "constraint": "Die letzte Bar zitiert die erste Bar mit neuem Kontext.",
-    "bars": 16,
-    "bpm": 88
+    "id": "flip-the-beat",
+    "title": "Flip the Beat",
+    "task": "Rappe 12 Bars zu „Gewitterfront“ einmal on-beat und direkt danach bewusst im Offbeat – vergleiche beide Takes.",
+    "constraint": "Jede vierte Zeile beginnt mit demselben Wort.",
+    "bars": 12,
+    "bpm": 152
   },
   "wordPacks": [
     {
-      "id": "eiszeit-thema",
-      "title": "Thema: Eiszeit",
+      "id": "gewitterfront-thema",
+      "title": "Thema: Gewitterfront",
       "words": [
-        "Kälte",
-        "Kristall",
-        "Frost",
-        "Atemwolke",
-        "Eis",
-        "Klinge"
+        "Blitz",
+        "Gewitter",
+        "Sturm",
+        "Energie",
+        "Druck",
+        "Beben"
       ]
     },
     {
-      "id": "2026-11-29-bilder",
+      "id": "2026-11-30-bilder",
       "title": "Bilder & Metaphern",
       "words": [
-        "Skyline",
-        "Anker",
-        "Schatten",
         "Radar",
-        "Satellit",
-        "Fundament"
+        "Asphalt",
+        "Neonlicht",
+        "Tresor",
+        "Silhouette",
+        "Tinte"
       ]
     },
     {
-      "id": "2026-11-29-energie",
+      "id": "2026-11-30-energie",
       "title": "Gefühl & Bewegung",
       "words": [
-        "Mut",
         "Fokus",
-        "Haltung",
-        "kreisen",
-        "landen",
-        "schweben"
+        "Geduld",
+        "Instinkt",
+        "grinden",
+        "steigen",
+        "tauchen"
       ]
     }
   ],
   "rhymePairs": [
     {
-      "a": "Boden",
-      "b": "Methoden"
+      "a": "Klang",
+      "b": "Drang"
+    },
+    {
+      "a": "Feuer",
+      "b": "teuer"
+    },
+    {
+      "a": "Kern",
+      "b": "fern"
     },
     {
       "a": "Glut",
       "b": "Mut"
     },
     {
-      "a": "Kette",
-      "b": "Wette"
+      "a": "Leben",
+      "b": "geben"
     },
     {
-      "a": "Ton",
-      "b": "davon"
-    },
-    {
-      "a": "Hand",
-      "b": "Verstand"
-    },
-    {
-      "a": "Beben",
-      "b": "schweben"
+      "a": "Fluss",
+      "b": "Schluss"
     }
   ],
   "starterBars": [
     {
-      "line": "Ich stapel Silben auf Frost, bis der Pegel sich häuft",
-      "syllables": 13
+      "line": "Druck im Blick, ich bleib ruhig auf der Eins",
+      "syllables": 10
     },
     {
-      "line": "Mit Echo in der Stimme klingt selbst Stille wie ein Ruf",
+      "line": "Ich zähl die Beats wie Energie, alles landet exakt",
       "syllables": 14
     },
     {
-      "line": "Eis bleibt der Anker, wenn der Offbeat mich ruft",
-      "syllables": 11
+      "line": "Mit Tinte in der Stimme klingt selbst Stille wie ein Ruf",
+      "syllables": 14
     },
     {
-      "line": "Aus Frost wird ein Plan, aus dem Plan wird ein Schritt",
-      "syllables": 11
+      "line": "Zwischen Energie und Tinte find ich Raum für den Reim",
+      "syllables": 14
     }
   ],
   "flowTip": {
-    "id": "aufnahme-check",
-    "title": "Der 24-Stunden-Check",
-    "tip": "Höre jede Aufnahme erst am nächsten Tag erneut. Frische Ohren erkennen Timing-Fehler sofort."
+    "id": "hook-erst",
+    "title": "Hook zuerst",
+    "tip": "Schreibe die Hook vor den Strophen. Sie definiert Tempo, Ton und Thema – die Bars folgen ihr."
   },
-  "quote": "Jede krumme Bar von heute ist das Fundament der geraden von morgen.",
+  "quote": "Bleib im Takt, auch wenn der Tag es nicht ist.",
   "beatPreset": {
-    "bpm": 88,
-    "pattern": "Boom Bap",
-    "energy": "mittel"
+    "bpm": 152,
+    "pattern": "Double-Time Drill",
+    "energy": "hoch"
   },
   "editorial": {
     "score": 100,
@@ -156,7 +156,7 @@
   "health": {
     "status": "gruen",
     "editionCount": 31,
-    "latestEdition": "2026-11-29",
+    "latestEdition": "2026-11-30",
     "archivedEditions": 30,
     "prunedEditions": 1,
     "notes": [

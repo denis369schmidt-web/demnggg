@@ -1,122 +1,122 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-11-30",
-  "generatedAt": "2026-11-30T16:58:50.044Z",
-  "attempt": 0,
+  "edition": "2026-12-01",
+  "generatedAt": "2026-12-01T23:53:11.689Z",
+  "attempt": 2,
   "theme": {
-    "id": "gewitterfront",
-    "title": "Gewitterfront",
-    "mood": "energisch",
-    "description": "Druck ablassen – jede Silbe ein Donnerschlag.",
+    "id": "neon-horizont",
+    "title": "Neon-Horizont",
+    "mood": "verträumt",
+    "description": "Zukunftsbilder zwischen Synthesizern und Stadtlichtern.",
     "keywords": [
-      "Gewitter",
-      "Blitz",
-      "Druck",
-      "Sturm",
-      "Energie",
-      "Beben"
+      "Neon",
+      "Horizont",
+      "Zukunft",
+      "Lichter",
+      "Vision",
+      "Signal"
     ]
   },
   "challenge": {
-    "id": "flip-the-beat",
-    "title": "Flip the Beat",
-    "task": "Rappe 12 Bars zu „Gewitterfront“ einmal on-beat und direkt danach bewusst im Offbeat – vergleiche beide Takes.",
-    "constraint": "Jede vierte Zeile beginnt mit demselben Wort.",
+    "id": "silben-sprint",
+    "title": "Silben-Sprint",
+    "task": "Schreibe 12 Bars zum Thema „Neon-Horizont“ und lande jede Punchline exakt auf der Snare (Zählzeit 3).",
+    "constraint": "Kein Wort darf doppelt als Zeilenende vorkommen.",
     "bars": 12,
-    "bpm": 152
+    "bpm": 81
   },
   "wordPacks": [
     {
-      "id": "gewitterfront-thema",
-      "title": "Thema: Gewitterfront",
+      "id": "neon-horizont-thema",
+      "title": "Thema: Neon-Horizont",
       "words": [
-        "Blitz",
-        "Gewitter",
-        "Sturm",
-        "Energie",
-        "Druck",
-        "Beben"
+        "Lichter",
+        "Signal",
+        "Vision",
+        "Horizont",
+        "Zukunft",
+        "Neon"
       ]
     },
     {
-      "id": "2026-11-30-bilder",
+      "id": "2026-12-01-bilder",
       "title": "Bilder & Metaphern",
       "words": [
-        "Radar",
-        "Asphalt",
         "Neonlicht",
-        "Tresor",
-        "Silhouette",
-        "Tinte"
+        "Anker",
+        "Asphalt",
+        "Fundament",
+        "Schatten",
+        "Echo"
       ]
     },
     {
-      "id": "2026-11-30-energie",
+      "id": "2026-12-01-energie",
       "title": "Gefühl & Bewegung",
       "words": [
-        "Fokus",
-        "Geduld",
+        "Glut",
         "Instinkt",
-        "grinden",
-        "steigen",
-        "tauchen"
+        "Stolz",
+        "kreisen",
+        "schweben",
+        "grinden"
       ]
     }
   ],
   "rhymePairs": [
     {
-      "a": "Klang",
-      "b": "Drang"
-    },
-    {
-      "a": "Feuer",
-      "b": "teuer"
+      "a": "Ton",
+      "b": "davon"
     },
     {
       "a": "Kern",
       "b": "fern"
     },
     {
-      "a": "Glut",
-      "b": "Mut"
+      "a": "Wort",
+      "b": "Ort"
+    },
+    {
+      "a": "Stein",
+      "b": "allein"
+    },
+    {
+      "a": "Klang",
+      "b": "Drang"
     },
     {
       "a": "Leben",
       "b": "geben"
-    },
-    {
-      "a": "Fluss",
-      "b": "Schluss"
     }
   ],
   "starterBars": [
     {
-      "line": "Druck im Blick, ich bleib ruhig auf der Eins",
-      "syllables": 10
+      "line": "Leuchtturm auf Repeat, bis die Hook von alleine läuft",
+      "syllables": 13
     },
     {
-      "line": "Ich zähl die Beats wie Energie, alles landet exakt",
-      "syllables": 14
+      "line": "Ich zähl die Beats wie Neon, alles landet exakt",
+      "syllables": 12
     },
     {
-      "line": "Mit Tinte in der Stimme klingt selbst Stille wie ein Ruf",
-      "syllables": 14
+      "line": "Neon bleibt der Anker, wenn der Offbeat mich ruft",
+      "syllables": 11
     },
     {
-      "line": "Zwischen Energie und Tinte find ich Raum für den Reim",
-      "syllables": 14
+      "line": "Zwischen Neon und Leuchtturm find ich Raum für den Reim",
+      "syllables": 12
     }
   ],
   "flowTip": {
-    "id": "hook-erst",
-    "title": "Hook zuerst",
-    "tip": "Schreibe die Hook vor den Strophen. Sie definiert Tempo, Ton und Thema – die Bars folgen ihr."
+    "id": "tempo-treppe",
+    "title": "Tempo-Treppe",
+    "tip": "Trainiere denselben Text bei 85, 95 und 110 BPM. Wer die Treppe hochkommt, sitzt bei jedem Beat."
   },
-  "quote": "Bleib im Takt, auch wenn der Tag es nicht ist.",
+  "quote": "Große Hooks entstehen oft aus kleinen Selbstgesprächen.",
   "beatPreset": {
-    "bpm": 152,
-    "pattern": "Double-Time Drill",
-    "energy": "hoch"
+    "bpm": 81,
+    "pattern": "Lo-Fi Chill",
+    "energy": "chill"
   },
   "editorial": {
     "score": 100,
@@ -156,7 +156,7 @@
   "health": {
     "status": "gruen",
     "editionCount": 31,
-    "latestEdition": "2026-11-30",
+    "latestEdition": "2026-12-01",
     "archivedEditions": 30,
     "prunedEditions": 1,
     "notes": [

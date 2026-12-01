@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "edition": "2026-12-01",
+  "generatedAt": "2026-12-01T23:53:11.689Z",
+  "attempt": 2,
+  "theme": {
+    "id": "neon-horizont",
+    "title": "Neon-Horizont",
+    "mood": "verträumt",
+    "description": "Zukunftsbilder zwischen Synthesizern und Stadtlichtern.",
+    "keywords": [
+      "Neon",
+      "Horizont",
+      "Zukunft",
+      "Lichter",
+      "Vision",
+      "Signal"
+    ]
+  },
+  "challenge": {
+    "id": "silben-sprint",
+    "title": "Silben-Sprint",
+    "task": "Schreibe 12 Bars zum Thema „Neon-Horizont“ und lande jede Punchline exakt auf der Snare (Zählzeit 3).",
+    "constraint": "Kein Wort darf doppelt als Zeilenende vorkommen.",
+    "bars": 12,
+    "bpm": 81
+  },
+  "wordPacks": [
+    {
+      "id": "neon-horizont-thema",
+      "title": "Thema: Neon-Horizont",
+      "words": [
+        "Lichter",
+        "Signal",
+        "Vision",
+        "Horizont",
+        "Zukunft",
+        "Neon"
+      ]
+    },
+    {
+      "id": "2026-12-01-bilder",
+      "title": "Bilder & Metaphern",
+      "words": [
+        "Neonlicht",
+        "Anker",
+        "Asphalt",
+        "Fundament",
+        "Schatten",
+        "Echo"
+      ]
+    },
+    {
+      "id": "2026-12-01-energie",
+      "title": "Gefühl & Bewegung",
+      "words": [
+        "Glut",
+        "Instinkt",
+        "Stolz",
+        "kreisen",
+        "schweben",
+        "grinden"
+      ]
+    }
+  ],
+  "rhymePairs": [
+    {
+      "a": "Ton",
+      "b": "davon"
+    },
+    {
+      "a": "Kern",
+      "b": "fern"
+    },
+    {
+      "a": "Wort",
+      "b": "Ort"
+    },
+    {
+      "a": "Stein",
+      "b": "allein"
+    },
+    {
+      "a": "Klang",
+      "b": "Drang"
+    },
+    {
+      "a": "Leben",
+      "b": "geben"
+    }
+  ],
+  "starterBars": [
+    {
+      "line": "Leuchtturm auf Repeat, bis die Hook von alleine läuft",
+      "syllables": 13
+    },
+    {
+      "line": "Ich zähl die Beats wie Neon, alles landet exakt",
+      "syllables": 12
+    },
+    {
+      "line": "Neon bleibt der Anker, wenn der Offbeat mich ruft",
+      "syllables": 11
+    },
+    {
+      "line": "Zwischen Neon und Leuchtturm find ich Raum für den Reim",
+      "syllables": 12
+    }
+  ],
+  "flowTip": {
+    "id": "tempo-treppe",
+    "title": "Tempo-Treppe",
+    "tip": "Trainiere denselben Text bei 85, 95 und 110 BPM. Wer die Treppe hochkommt, sitzt bei jedem Beat."
+  },
+  "quote": "Große Hooks entstehen oft aus kleinen Selbstgesprächen.",
+  "beatPreset": {
+    "bpm": 81,
+    "pattern": "Lo-Fi Chill",
+    "energy": "chill"
+  },
+  "editorial": {
+    "score": 100,
+    "gates": [
+      {
+        "gate": "Vollständigkeit",
+        "passed": true,
+        "details": "Alle Bestandteile der Edition sind vorhanden."
+      },
+      {
+        "gate": "Frische",
+        "passed": true,
+        "details": "Thema und Challenge sind neu gegenüber den letzten 5 Editionen."
+      },
+      {
+        "gate": "Lexikon",
+        "passed": true,
+        "details": "Keine gesperrten Begriffe gefunden."
+      },
+      {
+        "gate": "Silbendichte",
+        "passed": true,
+        "details": "Alle Starter-Bars liegen im Zielfenster (6–18 Silben)."
+      },
+      {
+        "gate": "Reimpaare",
+        "passed": true,
+        "details": "Alle Reimpaare klingen auf derselben Endung."
+      },
+      {
+        "gate": "Wortpakete",
+        "passed": true,
+        "details": "Jedes Wortpaket enthält mindestens fünf einzigartige Wörter."
+      }
+    ]
+  },
+  "health": {
+    "status": "gruen",
+    "editionCount": 31,
+    "latestEdition": "2026-12-01",
+    "archivedEditions": 30,
+    "prunedEditions": 1,
+    "notes": [
+      "Archiv ist aktuell und vollständig.",
+      "1 alte Edition(en) aus dem Archiv entfernt (Limit: 30)."
+    ]
+  }
+}

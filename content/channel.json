@@ -1,122 +1,122 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-01",
-  "generatedAt": "2026-12-01T23:53:11.689Z",
-  "attempt": 2,
+  "edition": "2026-12-03",
+  "generatedAt": "2026-12-03T05:02:00.125Z",
+  "attempt": 0,
   "theme": {
-    "id": "neon-horizont",
-    "title": "Neon-Horizont",
-    "mood": "verträumt",
-    "description": "Zukunftsbilder zwischen Synthesizern und Stadtlichtern.",
+    "id": "marktplatz",
+    "title": "Marktplatz",
+    "mood": "wach",
+    "description": "Beobachtungen aus der Stadt – Storytelling in Echtzeit.",
     "keywords": [
-      "Neon",
-      "Horizont",
-      "Zukunft",
-      "Lichter",
-      "Vision",
-      "Signal"
+      "Stadt",
+      "Stimmen",
+      "Menschen",
+      "Ecken",
+      "Geschichten",
+      "Puls"
     ]
   },
   "challenge": {
-    "id": "silben-sprint",
-    "title": "Silben-Sprint",
-    "task": "Schreibe 12 Bars zum Thema „Neon-Horizont“ und lande jede Punchline exakt auf der Snare (Zählzeit 3).",
+    "id": "vokal-fessel",
+    "title": "Vokal-Fessel",
+    "task": "Schreibe 16 Bars über „Marktplatz“, in denen jede Zeile auf denselben Vokalklang endet.",
     "constraint": "Kein Wort darf doppelt als Zeilenende vorkommen.",
-    "bars": 12,
-    "bpm": 81
+    "bars": 16,
+    "bpm": 145
   },
   "wordPacks": [
     {
-      "id": "neon-horizont-thema",
-      "title": "Thema: Neon-Horizont",
+      "id": "marktplatz-thema",
+      "title": "Thema: Marktplatz",
       "words": [
-        "Lichter",
-        "Signal",
-        "Vision",
-        "Horizont",
-        "Zukunft",
-        "Neon"
+        "Stadt",
+        "Ecken",
+        "Stimmen",
+        "Puls",
+        "Menschen",
+        "Geschichten"
       ]
     },
     {
-      "id": "2026-12-01-bilder",
+      "id": "2026-12-03-bilder",
       "title": "Bilder & Metaphern",
       "words": [
-        "Neonlicht",
-        "Anker",
+        "Echo",
+        "Antenne",
         "Asphalt",
-        "Fundament",
-        "Schatten",
-        "Echo"
+        "Kompass",
+        "Skyline",
+        "Radar"
       ]
     },
     {
-      "id": "2026-12-01-energie",
+      "id": "2026-12-03-energie",
       "title": "Gefühl & Bewegung",
       "words": [
-        "Glut",
-        "Instinkt",
         "Stolz",
-        "kreisen",
-        "schweben",
-        "grinden"
+        "Fokus",
+        "Feuer",
+        "driften",
+        "pushen",
+        "schweben"
       ]
     }
   ],
   "rhymePairs": [
     {
-      "a": "Ton",
-      "b": "davon"
+      "a": "Feuer",
+      "b": "teuer"
     },
     {
-      "a": "Kern",
-      "b": "fern"
+      "a": "Takt",
+      "b": "exakt"
+    },
+    {
+      "a": "Meer",
+      "b": "schwer"
     },
     {
       "a": "Wort",
       "b": "Ort"
     },
     {
-      "a": "Stein",
-      "b": "allein"
+      "a": "Wind",
+      "b": "geschwind"
     },
     {
-      "a": "Klang",
-      "b": "Drang"
-    },
-    {
-      "a": "Leben",
-      "b": "geben"
+      "a": "Licht",
+      "b": "Sicht"
     }
   ],
   "starterBars": [
     {
-      "line": "Leuchtturm auf Repeat, bis die Hook von alleine läuft",
-      "syllables": 13
-    },
-    {
-      "line": "Ich zähl die Beats wie Neon, alles landet exakt",
+      "line": "Menschen als Kompass und die Snare gibt den Takt",
       "syllables": 12
     },
     {
-      "line": "Neon bleibt der Anker, wenn der Offbeat mich ruft",
-      "syllables": 11
+      "line": "Ich stapel Silben auf Menschen, bis der Pegel sich häuft",
+      "syllables": 14
     },
     {
-      "line": "Zwischen Neon und Leuchtturm find ich Raum für den Reim",
+      "line": "Der Tag war Menschen, doch die Nacht macht ihn zu meinem",
+      "syllables": 13
+    },
+    {
+      "line": "Aus Menschen wird ein Plan, aus dem Plan wird ein Schritt",
       "syllables": 12
     }
   ],
   "flowTip": {
-    "id": "tempo-treppe",
-    "title": "Tempo-Treppe",
-    "tip": "Trainiere denselben Text bei 85, 95 und 110 BPM. Wer die Treppe hochkommt, sitzt bei jedem Beat."
+    "id": "doppelreim-leiter",
+    "title": "Doppelreim-Leiter",
+    "tip": "Übe Reimketten: ein Wort, dann zwei Silben, dann drei. Mehrsilbige Reime heben jeden Flow an."
   },
-  "quote": "Große Hooks entstehen oft aus kleinen Selbstgesprächen.",
+  "quote": "Schreib die Zeile, die du morgen hören willst.",
   "beatPreset": {
-    "bpm": 81,
-    "pattern": "Lo-Fi Chill",
-    "energy": "chill"
+    "bpm": 145,
+    "pattern": "Double-Time Drill",
+    "energy": "hoch"
   },
   "editorial": {
     "score": 100,
@@ -156,7 +156,7 @@
   "health": {
     "status": "gruen",
     "editionCount": 31,
-    "latestEdition": "2026-12-01",
+    "latestEdition": "2026-12-03",
     "archivedEditions": 30,
     "prunedEditions": 1,
     "notes": [

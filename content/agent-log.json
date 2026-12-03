@@ -1,5 +1,40 @@
 [
   {
+    "runAt": "2026-12-03T05:02:00.125Z",
+    "edition": "2026-12-03",
+    "attempt": 0,
+    "status": "veröffentlicht",
+    "score": 100,
+    "durationMs": 32,
+    "stages": [
+      {
+        "name": "Research",
+        "ok": true,
+        "summary": "Thema „Marktplatz“, Double-Time Drill @ 145 BPM."
+      },
+      {
+        "name": "Draft",
+        "ok": true,
+        "summary": "Challenge „Vokal-Fessel“ (16 Bars), Versuch 1."
+      },
+      {
+        "name": "Editor",
+        "ok": true,
+        "summary": "6/6 Gates grün, Score 100."
+      },
+      {
+        "name": "Maintenance",
+        "ok": true,
+        "summary": "Archiv: 30 Editionen, 1 bereinigt, Status gruen."
+      },
+      {
+        "name": "Publisher",
+        "ok": true,
+        "summary": "Edition 2026-12-03 veröffentlicht (Hash b14e637d)."
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-01T23:53:11.689Z",
     "edition": "2026-12-01",
     "attempt": 2,
@@ -1886,41 +1921,6 @@
         "name": "Publisher",
         "ok": true,
         "summary": "Edition 2026-10-13 veröffentlicht (Hash 7e18ad18)."
-      }
-    ]
-  },
-  {
-    "runAt": "2026-10-12T13:11:08.365Z",
-    "edition": "2026-10-12",
-    "attempt": 0,
-    "status": "veröffentlicht",
-    "score": 100,
-    "durationMs": 26,
-    "stages": [
-      {
-        "name": "Research",
-        "ok": true,
-        "summary": "Thema „Vollgas“, West Coast Bounce @ 93 BPM."
-      },
-      {
-        "name": "Draft",
-        "ok": true,
-        "summary": "Challenge „Silben-Sprint“ (12 Bars), Versuch 1."
-      },
-      {
-        "name": "Editor",
-        "ok": true,
-        "summary": "6/6 Gates grün, Score 100."
-      },
-      {
-        "name": "Maintenance",
-        "ok": true,
-        "summary": "Archiv: 30 Editionen, 1 bereinigt, Status gruen."
-      },
-      {
-        "name": "Publisher",
-        "ok": true,
-        "summary": "Edition 2026-10-12 veröffentlicht (Hash 88c2c392)."
       }
     ]
   }

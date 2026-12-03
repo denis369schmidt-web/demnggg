@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "edition": "2026-12-03",
+  "generatedAt": "2026-12-03T05:02:00.125Z",
+  "attempt": 0,
+  "theme": {
+    "id": "marktplatz",
+    "title": "Marktplatz",
+    "mood": "wach",
+    "description": "Beobachtungen aus der Stadt – Storytelling in Echtzeit.",
+    "keywords": [
+      "Stadt",
+      "Stimmen",
+      "Menschen",
+      "Ecken",
+      "Geschichten",
+      "Puls"
+    ]
+  },
+  "challenge": {
+    "id": "vokal-fessel",
+    "title": "Vokal-Fessel",
+    "task": "Schreibe 16 Bars über „Marktplatz“, in denen jede Zeile auf denselben Vokalklang endet.",
+    "constraint": "Kein Wort darf doppelt als Zeilenende vorkommen.",
+    "bars": 16,
+    "bpm": 145
+  },
+  "wordPacks": [
+    {
+      "id": "marktplatz-thema",
+      "title": "Thema: Marktplatz",
+      "words": [
+        "Stadt",
+        "Ecken",
+        "Stimmen",
+        "Puls",
+        "Menschen",
+        "Geschichten"
+      ]
+    },
+    {
+      "id": "2026-12-03-bilder",
+      "title": "Bilder & Metaphern",
+      "words": [
+        "Echo",
+        "Antenne",
+        "Asphalt",
+        "Kompass",
+        "Skyline",
+        "Radar"
+      ]
+    },
+    {
+      "id": "2026-12-03-energie",
+      "title": "Gefühl & Bewegung",
+      "words": [
+        "Stolz",
+        "Fokus",
+        "Feuer",
+        "driften",
+        "pushen",
+        "schweben"
+      ]
+    }
+  ],
+  "rhymePairs": [
+    {
+      "a": "Feuer",
+      "b": "teuer"
+    },
+    {
+      "a": "Takt",
+      "b": "exakt"
+    },
+    {
+      "a": "Meer",
+      "b": "schwer"
+    },
+    {
+      "a": "Wort",
+      "b": "Ort"
+    },
+    {
+      "a": "Wind",
+      "b": "geschwind"
+    },
+    {
+      "a": "Licht",
+      "b": "Sicht"
+    }
+  ],
+  "starterBars": [
+    {
+      "line": "Menschen als Kompass und die Snare gibt den Takt",
+      "syllables": 12
+    },
+    {
+      "line": "Ich stapel Silben auf Menschen, bis der Pegel sich häuft",
+      "syllables": 14
+    },
+    {
+      "line": "Der Tag war Menschen, doch die Nacht macht ihn zu meinem",
+      "syllables": 13
+    },
+    {
+      "line": "Aus Menschen wird ein Plan, aus dem Plan wird ein Schritt",
+      "syllables": 12
+    }
+  ],
+  "flowTip": {
+    "id": "doppelreim-leiter",
+    "title": "Doppelreim-Leiter",
+    "tip": "Übe Reimketten: ein Wort, dann zwei Silben, dann drei. Mehrsilbige Reime heben jeden Flow an."
+  },
+  "quote": "Schreib die Zeile, die du morgen hören willst.",
+  "beatPreset": {
+    "bpm": 145,
+    "pattern": "Double-Time Drill",
+    "energy": "hoch"
+  },
+  "editorial": {
+    "score": 100,
+    "gates": [
+      {
+        "gate": "Vollständigkeit",
+        "passed": true,
+        "details": "Alle Bestandteile der Edition sind vorhanden."
+      },
+      {
+        "gate": "Frische",
+        "passed": true,
+        "details": "Thema und Challenge sind neu gegenüber den letzten 5 Editionen."
+      },
+      {
+        "gate": "Lexikon",
+        "passed": true,
+        "details": "Keine gesperrten Begriffe gefunden."
+      },
+      {
+        "gate": "Silbendichte",
+        "passed": true,
+        "details": "Alle Starter-Bars liegen im Zielfenster (6–18 Silben)."
+      },
+      {
+        "gate": "Reimpaare",
+        "passed": true,
+        "details": "Alle Reimpaare klingen auf derselben Endung."
+      },
+      {
+        "gate": "Wortpakete",
+        "passed": true,
+        "details": "Jedes Wortpaket enthält mindestens fünf einzigartige Wörter."
+      }
+    ]
+  },
+  "health": {
+    "status": "gruen",
+    "editionCount": 31,
+    "latestEdition": "2026-12-03",
+    "archivedEditions": 30,
+    "prunedEditions": 1,
+    "notes": [
+      "Archiv ist aktuell und vollständig.",
+      "1 alte Edition(en) aus dem Archiv entfernt (Limit: 30)."
+    ]
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 1,
+  "edition": "2026-12-04",
+  "generatedAt": "2026-12-04T05:57:31.544Z",
+  "attempt": 1,
+  "theme": {
+    "id": "fokus-modus",
+    "title": "Fokus-Modus",
+    "mood": "ruhig",
+    "description": "Alles ausblenden, nur der Beat und du.",
+    "keywords": [
+      "Fokus",
+      "Ruhe",
+      "Atem",
+      "Ziel",
+      "Klarheit",
+      "Disziplin"
+    ]
+  },
+  "challenge": {
+    "id": "ein-wort-anker",
+    "title": "Ein-Wort-Anker",
+    "task": "Wähle ein Wort aus dem Paket „Gefühl & Bewegung“ und lasse es in 12 Bars zu „Fokus-Modus“ in jeder Zeile auftauchen.",
+    "constraint": "Wechsle einmal die Perspektive (Ich → Du oder Wir).",
+    "bars": 12,
+    "bpm": 159
+  },
+  "wordPacks": [
+    {
+      "id": "fokus-modus-thema",
+      "title": "Thema: Fokus-Modus",
+      "words": [
+        "Ruhe",
+        "Ziel",
+        "Disziplin",
+        "Klarheit",
+        "Atem",
+        "Fokus"
+      ]
+    },
+    {
+      "id": "2026-12-04-bilder",
+      "title": "Bilder & Metaphern",
+      "words": [
+        "Spiegel",
+        "Magnet",
+        "Tresor",
+        "Satellit",
+        "Antenne",
+        "Echo"
+      ]
+    },
+    {
+      "id": "2026-12-04-energie",
+      "title": "Gefühl & Bewegung",
+      "words": [
+        "Geduld",
+        "Feuer",
+        "Ruhe",
+        "driften",
+        "schweben",
+        "klettern"
+      ]
+    }
+  ],
+  "rhymePairs": [
+    {
+      "a": "Feuer",
+      "b": "teuer"
+    },
+    {
+      "a": "Welle",
+      "b": "Schwelle"
+    },
+    {
+      "a": "Herz",
+      "b": "Schmerz"
+    },
+    {
+      "a": "Glut",
+      "b": "Mut"
+    },
+    {
+      "a": "Wort",
+      "b": "Ort"
+    },
+    {
+      "a": "Licht",
+      "b": "Sicht"
+    }
+  ],
+  "starterBars": [
+    {
+      "line": "Mit Tinte in der Stimme klingt selbst Stille wie ein Ruf",
+      "syllables": 14
+    },
+    {
+      "line": "Aus Fokus wird ein Plan, aus dem Plan wird ein Schritt",
+      "syllables": 12
+    },
+    {
+      "line": "Fokus im Blick, ich bleib ruhig auf der Eins",
+      "syllables": 11
+    },
+    {
+      "line": "Ziel in der Hand und der Zweifel wird kleiner",
+      "syllables": 11
+    }
+  ],
+  "flowTip": {
+    "id": "hook-erst",
+    "title": "Hook zuerst",
+    "tip": "Schreibe die Hook vor den Strophen. Sie definiert Tempo, Ton und Thema – die Bars folgen ihr."
+  },
+  "quote": "Der Unterschied zwischen Probe und Performance ist nur das Publikum.",
+  "beatPreset": {
+    "bpm": 159,
+    "pattern": "Double-Time Drill",
+    "energy": "hoch"
+  },
+  "editorial": {
+    "score": 99,
+    "gates": [
+      {
+        "gate": "Vollständigkeit",
+        "passed": true,
+        "details": "Alle Bestandteile der Edition sind vorhanden."
+      },
+      {
+        "gate": "Frische",
+        "passed": true,
+        "details": "Thema und Challenge sind neu gegenüber den letzten 5 Editionen."
+      },
+      {
+        "gate": "Lexikon",
+        "passed": true,
+        "details": "Keine gesperrten Begriffe gefunden."
+      },
+      {
+        "gate": "Silbendichte",
+        "passed": true,
+        "details": "Alle Starter-Bars liegen im Zielfenster (6–18 Silben)."
+      },
+      {
+        "gate": "Reimpaare",
+        "passed": true,
+        "details": "Alle Reimpaare klingen auf derselben Endung."
+      },
+      {
+        "gate": "Wortpakete",
+        "passed": true,
+        "details": "Jedes Wortpaket enthält mindestens fünf einzigartige Wörter."
+      }
+    ]
+  },
+  "health": {
+    "status": "gruen",
+    "editionCount": 31,
+    "latestEdition": "2026-12-04",
+    "archivedEditions": 30,
+    "prunedEditions": 1,
+    "notes": [
+      "Archiv ist aktuell und vollständig.",
+      "1 alte Edition(en) aus dem Archiv entfernt (Limit: 30)."
+    ]
+  }
+}

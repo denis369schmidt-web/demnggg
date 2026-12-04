@@ -1,65 +1,65 @@
 {
   "schemaVersion": 1,
-  "edition": "2026-12-03",
-  "generatedAt": "2026-12-03T05:02:00.125Z",
-  "attempt": 0,
+  "edition": "2026-12-04",
+  "generatedAt": "2026-12-04T05:57:31.544Z",
+  "attempt": 1,
   "theme": {
-    "id": "marktplatz",
-    "title": "Marktplatz",
-    "mood": "wach",
-    "description": "Beobachtungen aus der Stadt – Storytelling in Echtzeit.",
+    "id": "fokus-modus",
+    "title": "Fokus-Modus",
+    "mood": "ruhig",
+    "description": "Alles ausblenden, nur der Beat und du.",
     "keywords": [
-      "Stadt",
-      "Stimmen",
-      "Menschen",
-      "Ecken",
-      "Geschichten",
-      "Puls"
+      "Fokus",
+      "Ruhe",
+      "Atem",
+      "Ziel",
+      "Klarheit",
+      "Disziplin"
     ]
   },
   "challenge": {
-    "id": "vokal-fessel",
-    "title": "Vokal-Fessel",
-    "task": "Schreibe 16 Bars über „Marktplatz“, in denen jede Zeile auf denselben Vokalklang endet.",
-    "constraint": "Kein Wort darf doppelt als Zeilenende vorkommen.",
-    "bars": 16,
-    "bpm": 145
+    "id": "ein-wort-anker",
+    "title": "Ein-Wort-Anker",
+    "task": "Wähle ein Wort aus dem Paket „Gefühl & Bewegung“ und lasse es in 12 Bars zu „Fokus-Modus“ in jeder Zeile auftauchen.",
+    "constraint": "Wechsle einmal die Perspektive (Ich → Du oder Wir).",
+    "bars": 12,
+    "bpm": 159
   },
   "wordPacks": [
     {
-      "id": "marktplatz-thema",
-      "title": "Thema: Marktplatz",
+      "id": "fokus-modus-thema",
+      "title": "Thema: Fokus-Modus",
       "words": [
-        "Stadt",
-        "Ecken",
-        "Stimmen",
-        "Puls",
-        "Menschen",
-        "Geschichten"
+        "Ruhe",
+        "Ziel",
+        "Disziplin",
+        "Klarheit",
+        "Atem",
+        "Fokus"
       ]
     },
     {
-      "id": "2026-12-03-bilder",
+      "id": "2026-12-04-bilder",
       "title": "Bilder & Metaphern",
       "words": [
-        "Echo",
+        "Spiegel",
+        "Magnet",
+        "Tresor",
+        "Satellit",
         "Antenne",
-        "Asphalt",
-        "Kompass",
-        "Skyline",
-        "Radar"
+        "Echo"
       ]
     },
     {
-      "id": "2026-12-03-energie",
+      "id": "2026-12-04-energie",
       "title": "Gefühl & Bewegung",
       "words": [
-        "Stolz",
-        "Fokus",
+        "Geduld",
         "Feuer",
+        "Ruhe",
         "driften",
-        "pushen",
-        "schweben"
+        "schweben",
+        "klettern"
       ]
     }
   ],
@@ -69,20 +69,20 @@
       "b": "teuer"
     },
     {
-      "a": "Takt",
-      "b": "exakt"
+      "a": "Welle",
+      "b": "Schwelle"
     },
     {
-      "a": "Meer",
-      "b": "schwer"
+      "a": "Herz",
+      "b": "Schmerz"
+    },
+    {
+      "a": "Glut",
+      "b": "Mut"
     },
     {
       "a": "Wort",
       "b": "Ort"
-    },
-    {
-      "a": "Wind",
-      "b": "geschwind"
     },
     {
       "a": "Licht",
@@ -91,35 +91,35 @@
   ],
   "starterBars": [
     {
-      "line": "Menschen als Kompass und die Snare gibt den Takt",
-      "syllables": 12
-    },
-    {
-      "line": "Ich stapel Silben auf Menschen, bis der Pegel sich häuft",
+      "line": "Mit Tinte in der Stimme klingt selbst Stille wie ein Ruf",
       "syllables": 14
     },
     {
-      "line": "Der Tag war Menschen, doch die Nacht macht ihn zu meinem",
-      "syllables": 13
+      "line": "Aus Fokus wird ein Plan, aus dem Plan wird ein Schritt",
+      "syllables": 12
     },
     {
-      "line": "Aus Menschen wird ein Plan, aus dem Plan wird ein Schritt",
-      "syllables": 12
+      "line": "Fokus im Blick, ich bleib ruhig auf der Eins",
+      "syllables": 11
+    },
+    {
+      "line": "Ziel in der Hand und der Zweifel wird kleiner",
+      "syllables": 11
     }
   ],
   "flowTip": {
-    "id": "doppelreim-leiter",
-    "title": "Doppelreim-Leiter",
-    "tip": "Übe Reimketten: ein Wort, dann zwei Silben, dann drei. Mehrsilbige Reime heben jeden Flow an."
+    "id": "hook-erst",
+    "title": "Hook zuerst",
+    "tip": "Schreibe die Hook vor den Strophen. Sie definiert Tempo, Ton und Thema – die Bars folgen ihr."
   },
-  "quote": "Schreib die Zeile, die du morgen hören willst.",
+  "quote": "Der Unterschied zwischen Probe und Performance ist nur das Publikum.",
   "beatPreset": {
-    "bpm": 145,
+    "bpm": 159,
     "pattern": "Double-Time Drill",
     "energy": "hoch"
   },
   "editorial": {
-    "score": 100,
+    "score": 99,
     "gates": [
       {
         "gate": "Vollständigkeit",
@@ -156,7 +156,7 @@
   "health": {
     "status": "gruen",
     "editionCount": 31,
-    "latestEdition": "2026-12-03",
+    "latestEdition": "2026-12-04",
     "archivedEditions": 30,
     "prunedEditions": 1,
     "notes": [

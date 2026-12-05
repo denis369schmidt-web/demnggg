@@ -1,5 +1,40 @@
 [
   {
+    "runAt": "2026-12-05T14:22:17.886Z",
+    "edition": "2026-12-05",
+    "attempt": 0,
+    "status": "veröffentlicht",
+    "score": 100,
+    "durationMs": 31,
+    "stages": [
+      {
+        "name": "Research",
+        "ok": true,
+        "summary": "Thema „Gipfelsturm“, Double-Time Drill @ 149 BPM."
+      },
+      {
+        "name": "Draft",
+        "ok": true,
+        "summary": "Challenge „Atem-Marathon“ (12 Bars), Versuch 1."
+      },
+      {
+        "name": "Editor",
+        "ok": true,
+        "summary": "6/6 Gates grün, Score 100."
+      },
+      {
+        "name": "Maintenance",
+        "ok": true,
+        "summary": "Archiv: 30 Editionen, 1 bereinigt, Status gruen."
+      },
+      {
+        "name": "Publisher",
+        "ok": true,
+        "summary": "Edition 2026-12-05 veröffentlicht (Hash 37ed8d34)."
+      }
+    ]
+  },
+  {
     "runAt": "2026-12-04T05:57:31.544Z",
     "edition": "2026-12-04",
     "attempt": 1,
@@ -1871,61 +1906,6 @@
         "name": "Publisher",
         "ok": true,
         "summary": "Edition 2026-10-15 veröffentlicht (Hash 18b92ebd)."
-      }
-    ]
-  },
-  {
-    "runAt": "2026-10-14T10:13:55.293Z",
-    "edition": "2026-10-14",
-    "attempt": 4,
-    "status": "veröffentlicht",
-    "score": 100,
-    "durationMs": 17,
-    "stages": [
-      {
-        "name": "Editor",
-        "ok": false,
-        "summary": "Versuch 1 abgelehnt (Frische)."
-      },
-      {
-        "name": "Editor",
-        "ok": false,
-        "summary": "Versuch 2 abgelehnt (Frische)."
-      },
-      {
-        "name": "Editor",
-        "ok": false,
-        "summary": "Versuch 3 abgelehnt (Frische)."
-      },
-      {
-        "name": "Editor",
-        "ok": false,
-        "summary": "Versuch 4 abgelehnt (Frische)."
-      },
-      {
-        "name": "Research",
-        "ok": true,
-        "summary": "Thema „Spiegelbild“, Lo-Fi Chill @ 73 BPM."
-      },
-      {
-        "name": "Draft",
-        "ok": true,
-        "summary": "Challenge „Vokal-Fessel“ (8 Bars), Versuch 5."
-      },
-      {
-        "name": "Editor",
-        "ok": true,
-        "summary": "6/6 Gates grün, Score 100."
-      },
-      {
-        "name": "Maintenance",
-        "ok": true,
-        "summary": "Archiv: 30 Editionen, 1 bereinigt, Status gruen."
-      },
-      {
-        "name": "Publisher",
-        "ok": true,
-        "summary": "Edition 2026-10-14 veröffentlicht (Hash b13b8b8f)."
       }
     ]
   }
